@@ -2,4 +2,7 @@ _site/
 .sass-cache/
 .jekyll-cache/
 .jekyll-metadata
-Gemfile.lock
+vendor/
+.bundle/
+.DS_Store
+_config_pages.yml

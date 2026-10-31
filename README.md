@@ -1,23 +1,32 @@
-﻿This is the repository for my personal website.
+# mccourtphysics.com
 
-## Development
-Currently, the site is hosted on GitHub Pages.
+Personal website of Joseph McCourt, built with Jekyll using the
+[academic-website-template](https://github.com/sbryngelson/academic-website-template) (MIT).
 
-### Local Setup
-1. Open `index.html` in your browser to view the site locally (without hosting)
+## Where things live
 
-### Live Development
-1. Right click `index.html` and select `Open with Live Server` to view the site changes live
+| To change...            | Edit                                              |
+|-------------------------|---------------------------------------------------|
+| Name, title, links, nav | `_config.yml`                                     |
+| Publications            | `assets/ref.bib` (BibTeX; `selected={true}` shows on Home) |
+| Home / About / Research | `_pages/home.md`, `about.md`, `research.md`       |
+| Experience, skills      | `_data/experience.yml`, `_data/skills.yml`        |
+| Research interest chips | `_data/research_interests.yml`                    |
+| Sidebar news            | `_data/news.yml`                                  |
+| Styling                 | `_sass/`                                          |
 
-### Structure
-- `index.html` - Main page
-- `css/` - Stylesheet directory
-- `js/` - JavaScript directory
-- `images/` - Images and graphics
+`_data/interests.yml` and `images/interests/` are kept from the old Interests
+page but are not currently linked from the site.
 
-### Technologies Used
-- HTML5
-- CSS3
-- JavaScript
+## Local development
 
+```bash
+bundle install
+bundle exec jekyll serve
+```
 
+## Deployment
+
+`.github/workflows/deploy.yml` builds and deploys to GitHub Pages on every push
+to `main`. In the repository settings, **Pages > Source** must be set to
+**GitHub Actions** (jekyll-scholar is not supported by the branch-based builder).

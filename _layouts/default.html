@@ -1,22 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    {% include head.html %}
-</head>
-<body>
-    <a href="#main-content" class="skip-link">Skip to main content</a>
+<html lang="{{ site.lang | default: 'en' }}">
+
+  {% include head.html %}
+
+  <body data-baseurl="{{ site.baseurl }}">
+    <a class="skip-link" href="#main">Skip to content</a>
+    {% include icons.svg %}
 
     {% include header.html %}
 
-    <div id="main-content">
-        {{ content }}
-    </div>
+    <main id="main" class="site-container">
+      {{ content }}
+    </main>
 
     {% include footer.html %}
 
-    {% include mobile-nav.html %}
-    {% include theme-toggle.html %}
+  </body>
 
-    <script src="/assets/js/main.js" defer></script>
-</body>
 </html>
