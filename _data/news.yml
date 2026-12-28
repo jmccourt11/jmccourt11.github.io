@@ -1,0 +1,14 @@
+# News items shown on the home page sidebar.
+# The 3 most recent are shown; all appear on /allnews.
+# Each entry needs: date, headline
+- date: December 2025
+  headline: "Joined Lila Sciences as Scientist II, Physical Science Research, Characterization"
+
+- date: October 2025
+  headline: "Co-authored \"Programming Defects and Cavities into Colloidal Crystals Engineered With DNA\" in Advanced Materials"
+
+- date: September 2025
+  headline: "pty-co-SAXS proceedings paper published in Proc. SPIE, X-Ray Nanoimaging: Instruments and Methods VII"
+
+- date: April 2025
+  headline: "Presented pty-co-SAXS at MLXN 2025: Machine Learning for X-ray and Neutron Science"

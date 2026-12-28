@@ -1,32 +1,18 @@
 ---
-layout: default
-title: Interests
+layout: null
 permalink: /interests.html
-description: "A curated collection of papers, videos, and articles on X-ray physics, machine learning, baseball, and more."
+sitemap: false
 ---
-    <main>
-        <section id="interests">
-            <h2>Interesting Links</h2>
-            <p class="section-intro">A collection of papers, videos, articles, games, tutorials, and other things I find interesting or useful.</p>
-
-            <div class="interests-grid">
-                {% for item in site.data.interests %}
-                <div class="interest-card">
-                    <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
-                        <div class="interest-thumbnail">
-                            <img src="{{ item.image }}" alt="{{ item.title }}" loading="lazy" decoding="async"{% if item.thumbnail_contain %} style="object-fit: contain; max-height: 80%; margin: auto; display: block;"{% endif %}>
-                        </div>
-                        <div class="interest-content">
-                            <h3>{{ item.title }}</h3>
-                            <p class="interest-source">{{ item.source }}</p>
-                            <p class="interest-description">{{ item.description }}{% if item.description_link %} <a href="{{ item.description_link.url }}" target="_blank" rel="noopener noreferrer" class="inline-link">{{ item.description_link.text }}</a>{% endif %}</p>
-                            {% for tag in item.tags %}
-                            <span class="interest-tag">{{ tag }}</span>
-                            {% endfor %}
-                        </div>
-                    </a>
-                </div>
-                {% endfor %}
-            </div>
-        </section>
-    </main>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting&hellip;</title>
+  <link rel="canonical" href="{{ '/' | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ '/' | relative_url }}">
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <p>This page has moved. <a href="{{ '/' | relative_url }}">Continue to the new page.</a></p>
+</body>
+</html>
