@@ -112,4 +112,4 @@ permalink: /research/
 </div>
 </div>
 
-<p><a href="{{ '/publications' | relative_url }}">See all publications and presentations &rarr;</a></p>
+<p><a href="{{ '/publications/' | relative_url }}">See all publications and presentations &rarr;</a></p>

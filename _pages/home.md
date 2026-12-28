@@ -9,7 +9,7 @@ permalink: /
 
 <div class="chip-container" markdown="0">
 {% for interest in site.data.research_interests %}
-<a href="{{ '/research' | relative_url }}" class="chip">{{ interest }}</a>
+<a href="{{ '/research/' | relative_url }}" class="chip">{{ interest }}</a>
 {% endfor %}
 </div>
 
@@ -23,6 +23,6 @@ Currently building AI-driven workflows for accelerating scientific discovery at 
 
 <div class="section-card selected-pubs" markdown="0">
 {{ selected }}
-<p style="margin: var(--space-4) 0 0;"><a href="{{ '/publications' | relative_url }}">All publications &rarr;</a></p>
+<p style="margin: var(--space-4) 0 0;"><a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
 </div>
 {% endif %}
