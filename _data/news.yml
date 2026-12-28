@@ -1,6 +1,9 @@
 # News items shown on the home page sidebar.
 # The 3 most recent are shown; all appear on /allnews.
 # Each entry needs: date, headline
+- date: August 2026
+  headline: "Pty-co-SAXSNN paper published in MRS Communications"
+
 - date: December 2025
   headline: "Joined Lila Sciences as Scientist II, Physical Science Research, Characterization"
 
