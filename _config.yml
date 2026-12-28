@@ -114,6 +114,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - CLAUDE.md
   - UPGRADING.md
   - LICENSE
   - setup.sh
