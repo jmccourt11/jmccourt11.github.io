@@ -9,7 +9,7 @@ Personal website of Joseph McCourt, built with Jekyll using the
 |-------------------------|---------------------------------------------------|
 | Name, title, links, nav | `_config.yml`                                     |
 | Publications            | `assets/ref.bib` (BibTeX; `selected={true}` shows on Home) |
-| Home / About / Research | `_pages/home.md`, `about.md`, `research.md`       |
+| Home / About / Research / Projects | `_pages/home.md`, `about.md`, `research.md`, `projects.md` |
 | Experience, skills      | `_data/experience.yml`, `_data/skills.yml`        |
 | Research interest chips | `_data/research_interests.yml`                    |
 | Sidebar news            | `_data/news.yml`                                  |
