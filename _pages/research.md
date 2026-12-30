@@ -27,10 +27,10 @@ permalink: /research/
 </div>
 
 <div class="research-card">
-<img src="{{ '/images/research/ptycosaxs.webp' | relative_url }}" class="research-thumb" width="400" height="270" loading="lazy" alt="Ptychography and SAXS imaging">
+<img src="{{ '/images/research/ptycosaxs_setup.webp' | relative_url }}" class="research-thumb" width="800" height="465" loading="lazy" alt="Experimental setup for combined X-ray ptychography and SAXS: a focused X-ray beam scans a sample at overlapping positions, and a detector records the scattering patterns">
 <div class="research-body">
 <h2 class="research-title">X-ray Ptychography</h2>
-<p class="research-desc">PtychoSAXS: combined X-ray ptychography and SAXS imaging for nanostructure characterization, developed during my postdoctoral appointment at Argonne National Laboratory.</p>
+<p class="research-desc">PtychoSAXS: combined X-ray ptychography and SAXS imaging for nanostructure characterization, developed during my postdoctoral appointment at Argonne National Laboratory. <a href="https://doi.org/10.1557/s43579-026-01027-5" target="_blank" rel="noopener noreferrer">MRS Communications, 2026</a> (image: Fig. 1a, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, cropped)</p>
 </div>
 </div>
 
@@ -38,7 +38,7 @@ permalink: /research/
 <img src="{{ '/images/research/RC02_3D_ED_isosurface_0.6_2.3.webp' | relative_url }}" class="research-thumb" width="400" height="219" loading="lazy" alt="Three-dimensional electron density isosurface">
 <div class="research-body">
 <h2 class="research-title">X-ray Tomography</h2>
-<p class="research-desc">Optimizing data acquisition and 3D tomographic reconstruction techniques using AI-enhanced workflows.</p>
+<p class="research-desc">Optimizing data acquisition and 3D tomographic reconstruction techniques using AI-enhanced workflows. <a href="https://doi.org/10.1002/adma.202503522" target="_blank" rel="noopener noreferrer">Advanced Materials, 2025</a></p>
 </div>
 </div>
 
@@ -70,7 +70,7 @@ permalink: /research/
 <img src="{{ '/images/research/waxs_diffraction_analysis.webp' | relative_url }}" class="research-thumb" width="400" height="303" loading="lazy" alt="X-ray diffraction analysis">
 <div class="research-body">
 <h2 class="research-title">X-ray Diffraction Analysis</h2>
-<p class="research-desc">Automated Python and Bash data processing pipelines for extracting structural parameters from scattering and diffraction data.</p>
+<p class="research-desc">Automated Python and Bash data processing pipelines for extracting structural parameters from scattering and diffraction data. <a href="https://doi.org/10.1021/acscentsci.2c00447" target="_blank" rel="noopener noreferrer">ACS Central Science, 2022</a></p>
 </div>
 </div>
 
@@ -78,7 +78,7 @@ permalink: /research/
 <img src="{{ '/images/research/Xray_scattering_cochleate.webp' | relative_url }}" class="research-thumb" width="310" height="400" loading="lazy" alt="X-ray scattering from a nanoscale structure">
 <div class="research-body">
 <h2 class="research-title">Nanoscale Mathematical Modelling</h2>
-<p class="research-desc">Mathematical modelling of X-ray scattering from self-assembled nanoscale structures measured at synchrotron beamlines.</p>
+<p class="research-desc">Mathematical modelling of X-ray scattering from self-assembled nanoscale structures measured at synchrotron beamlines. <a href="https://doi.org/10.21985/n2-vpr8-sg35" target="_blank" rel="noopener noreferrer">PhD Dissertation, 2023</a></p>
 </div>
 </div>
 
@@ -86,7 +86,7 @@ permalink: /research/
 <img src="{{ '/images/research/MD_simulations_fluctuations.webp' | relative_url }}" class="research-thumb" width="400" height="249" loading="lazy" alt="Molecular dynamics of a bilayer membrane">
 <div class="research-body">
 <h2 class="research-title">Molecular Dynamics of Bilayer Membranes</h2>
-<p class="research-desc">HPC-accelerated molecular dynamics simulations of lipid bilayer membranes and their fluctuations.</p>
+<p class="research-desc">HPC-accelerated molecular dynamics simulations of lipid bilayer membranes and their fluctuations. <a href="https://doi.org/10.21985/n2-vpr8-sg35" target="_blank" rel="noopener noreferrer">PhD Dissertation, 2023</a></p>
 </div>
 </div>
 
@@ -94,7 +94,7 @@ permalink: /research/
 <img src="{{ '/images/research/MD_simulations_parameterization.webp' | relative_url }}" class="research-thumb" width="357" height="400" loading="lazy" alt="Molecular dynamics of lipid molecules">
 <div class="research-body">
 <h2 class="research-title">Molecular Dynamics of Lipid Molecules</h2>
-<p class="research-desc">Molecular dynamics simulations of lipid molecules, including their parameterization.</p>
+<p class="research-desc">Molecular dynamics simulations of lipid molecules, including their parameterization. <a href="https://doi.org/10.21985/n2-vpr8-sg35" target="_blank" rel="noopener noreferrer">PhD Dissertation, 2023</a></p>
 </div>
 </div>
 
@@ -102,6 +102,10 @@ permalink: /research/
 
 <div class="section-card" markdown="0" style="margin-top: var(--space-8);">
 <h3>Previous Research</h3>
+<div class="exp-item">
+<h4 class="exp-title">Argonne National Laboratory (2023&ndash;2025)</h4>
+<p>As a postdoctoral appointee, developed combined X-ray ptychography and SAXS imaging (pty-co-SAXS) for nanostructure characterization, including GPU-accelerated data processing, convolutional neural networks for analyzing diffraction patterns, and 3D tomographic reconstruction.</p>
+</div>
 <div class="exp-item">
 <h4 class="exp-title">Northwestern University (2018&ndash;2023)</h4>
 <p>Analyzed the self-assembly of lipid molecules and nano-particles using X-ray scattering experiments and molecular dynamics simulations.</p>
