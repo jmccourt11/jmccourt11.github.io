@@ -11,6 +11,8 @@ information out of it.
 - Work on a branch and open a PR. Other changes may be merged once the build passes.
 - After every push or merge, watch the build and deploy until they finish. Fix failures, and report every
   failure even if it is already fixed.
+- Before calling a PR done, update this file or the README if commands, structure, or setup changed, and tell Joseph if
+  the project's status or next step changed.
 - Ask before deleting data, changing access or the domain, force-pushing, or rewriting history.
 
 ## Build and check
