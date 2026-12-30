@@ -3,5 +3,6 @@ layout: null
 ---
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="14" fill="{{ site.accent_color | default: '#1a7a6d' }}"/>
-  <text x="32" y="44" font-family="Georgia,serif" font-size="30" font-weight="700" fill="white" text-anchor="middle">{{ site.name | truncate: 1, "" }}{{ site.name | split: " " | last | truncate: 1, "" }}</text>
+  <!-- Greek small lambda, Source Serif 4 Bold, as an outline so it needs no font -->
+  <path fill="white" d="M16.6 51.3 16.1 50.5 30.2 22.2 33.5 31 25.7 51.8ZM42.1 52Q40.3 52 38.9 51.2Q37.6 50.3 36.6 48.4Q35.7 46.6 35.1 43.4L32.8 31.8H32L29.9 23.6Q29.3 21.6 28.4 20.5Q27.5 19.4 26.3 19.1Q25.1 18.7 23.4 18.7Q21.7 18.7 20.4 19.1Q19.1 19.6 18.1 20.3L16.1 17.5Q16.8 16 17.9 14.8Q19.1 13.5 20.5 12.8Q22 12 23.8 12Q25.8 12 27.3 12.8Q28.7 13.6 29.9 15.4Q31 17.2 32 20.2L37.8 38.3Q38.6 41 39.6 42.5Q40.6 44 41.8 44.5Q43 45.1 44.4 45.1Q45.2 45.1 45.9 45Q46.6 44.8 47 44.7L47.9 47.2Q47.4 48.3 46.7 49.4Q45.9 50.5 44.8 51.3Q43.7 52 42.1 52Z"/>
 </svg>
