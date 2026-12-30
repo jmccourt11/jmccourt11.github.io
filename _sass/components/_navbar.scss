@@ -131,3 +131,11 @@
     margin-top: var(--space-3);
   }
 }
+
+// Smallest phones: keep the name and menu button on one line
+@media (max-width: 359px) {
+  .navbar-brand {
+    font-size: 1rem;
+    margin-right: 0;
+  }
+}

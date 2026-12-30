@@ -1,7 +1,7 @@
 # ============================================================
 # STEP 1: Your Identity (required)
 # ============================================================
-name: "Joseph McCourt"
+name: "Joseph (Joey) McCourt"
 title: "Scientist II, Characterization"
 institution: "Lila Sciences, Inc."
 email: jmccourt@lila.ai
@@ -27,7 +27,7 @@ links:
 accent_color: "#2a6fa8"      # theme color; light and dark variants are derived automatically
 dark_mode: true              # set to false to disable dark mode entirely
 math: false                  # true loads MathJax on every page; or add `math: true` to individual pages
-description: "Personal website of Joseph McCourt, Ph.D. physicist and Scientist at Lila Sciences specializing in X-ray characterization, AI-driven data workflows, and soft matter physics."
+description: "Personal website of Joseph (Joey) McCourt, Ph.D. physicist and Scientist at Lila Sciences specializing in X-ray characterization, AI-driven data workflows, and soft matter physics."
 
 # When deploying with the included GitHub Actions workflow these are filled
 # in automatically from your Pages settings (user site, project site, or
