@@ -28,7 +28,7 @@ full_width: true
 </section>
 
 <div class="home-links" markdown="0">
-<a href="{{ '/research/' | relative_url }}"><strong>What I work on</strong> AI workflows and automation for experiments and data analysis.</a>
+<a href="{{ '/research/' | relative_url }}"><strong>What I work on</strong> AI workflows and automation for experiments and data analysis, with a focus on X-ray related experiments/analysis.</a>
 <a href="{{ '/publications/' | relative_url }}"><strong>Papers</strong> Publications and talks, with full citations.</a>
 <a href="{{ '/about/' | relative_url }}"><strong>About me</strong> My work so far, and what I do outside it.</a>
 </div>
