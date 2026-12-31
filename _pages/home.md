@@ -21,4 +21,5 @@ full_width: true
 <a href="{{ '/research/' | relative_url }}"><strong>What I work on</strong> AI workflows and automation for experiments and data analysis.</a>
 <a href="{{ '/publications/' | relative_url }}"><strong>Papers</strong> Publications and talks, with full citations.</a>
 <a href="{{ '/about/' | relative_url }}"><strong>About me</strong> My work so far, and what I do outside it.</a>
+<a href="{{ '/scattering/' | relative_url }}"><strong>Shape to scattering</strong> Short animations of how X-rays reveal tiny shapes.</a>
 </div>

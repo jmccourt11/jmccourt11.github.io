@@ -1,0 +1,57 @@
+// =============================================================
+// Shape to scattering — a shape and its X-ray pattern, side by side
+// =============================================================
+
+.scattering {
+  max-width: 44rem;
+  margin: 0 auto;
+
+  canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: var(--radius-md);
+    background-color: var(--bg-hero); // same in light and dark mode
+  }
+
+  figure { margin: 0; }
+
+  figcaption {
+    margin-top: var(--space-2);
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    text-align: center;
+  }
+}
+
+.scattering-views {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+
+  @media (max-width: 640px) { gap: var(--space-2); }
+}
+
+.scattering-bar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+
+  @media (max-width: 640px) { flex-direction: column; }
+
+  // Room for the longest caption, so the page doesn't jump between scenes
+  p {
+    min-height: 3.5em;
+    margin: 0;
+
+    @media (max-width: 640px) { min-height: 7em; }
+  }
+
+  button {
+    flex: none;
+    min-width: 5.5rem;
+    min-height: 2.75rem; // comfortable to tap
+  }
+}
