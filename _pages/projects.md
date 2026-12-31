@@ -7,7 +7,7 @@ permalink: /projects/
 # Projects
 
 <div class="section-card" markdown="0">
-<h3>Shape to Scattering</h3>
+<h3>What Is X-ray Physics?</h3>
 <p class="exp-meta">Live &middot; JavaScript, Canvas</p>
 <p>Short animations of how a tiny shape, or a crystal made of many copies of it, shows up in an X-ray pattern. Each pattern is calculated in your browser as the animation plays.</p>
 <p><a href="{{ '/scattering/' | relative_url }}">Watch the animations &rarr;</a></p>
