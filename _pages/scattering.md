@@ -1,12 +1,12 @@
 ---
-title: "Shape to scattering"
+title: "What is X-ray physics?"
 layout: page
 permalink: /scattering/
 ---
 
-# Shape to scattering
+# What is X-ray physics?
 
-When X-rays pass through something tiny, they scatter into a pattern that depends on its shape. On the left is a shape, and on the right is a simplified version of the pattern a detector would record. Small shapes make wide patterns, and repeated shapes make bright spots.
+When X-rays pass through something tiny, they scatter into a pattern that depends on its shape. On the left is a shape, and on the right is a simplified version of the pattern a detector would record. Small shapes make wide patterns, and repeated shapes make bright spots. It’s a simplification, but a useful guide to the things I think about.
 
 <div class="section-card" markdown="0">
 {% include scattering.html scenes="shapes" label="Animation of a shape changing" %}

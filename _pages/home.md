@@ -17,9 +17,20 @@ full_width: true
 {% include wave.html %}
 </section>
 
+<section class="home-physics" markdown="0">
+<div>
+<h2>What is X-ray physics?</h2>
+<p>X-rays can show us things far too small to see with ordinary light. Shine them through a material and they scatter into a pattern, and that pattern holds clues about the shapes inside. My work is about reading those clues.</p>
+<p>This is a simplification, but it’s a useful guide to the things I think about.</p>
+<p><a href="{{ '/scattering/' | relative_url }}">See more shapes and crystals &rarr;</a></p>
+</div>
+{% include scattering.html scenes="shapes" label="Animation of a shape changing" %}
+</section>
+
 <div class="home-links" markdown="0">
 <a href="{{ '/research/' | relative_url }}"><strong>What I work on</strong> AI workflows and automation for experiments and data analysis.</a>
 <a href="{{ '/publications/' | relative_url }}"><strong>Papers</strong> Publications and talks, with full citations.</a>
 <a href="{{ '/about/' | relative_url }}"><strong>About me</strong> My work so far, and what I do outside it.</a>
-<a href="{{ '/scattering/' | relative_url }}"><strong>Shape to scattering</strong> Short animations of how X-rays reveal tiny shapes.</a>
 </div>
+
+<script src="{{ '/assets/js/scattering.js' | relative_url }}" defer></script>

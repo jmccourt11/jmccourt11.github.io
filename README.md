@@ -15,7 +15,7 @@ Personal website of Joseph McCourt, built with Jekyll using the
 | Accent color            | `accent_color` in `_config.yml`                   |
 | Light and dark backgrounds | `_sass/base/_variables.scss`                   |
 | Home page wave          | `_includes/wave.html`, `_sass/layouts/_home.scss`, `assets/js/site.js` |
-| Shape to scattering page | `_pages/scattering.md`, `_includes/scattering.html`, `assets/js/scattering.js` (scenes, captions, pattern calculation), `_sass/layouts/_scattering.scss` |
+| X-ray physics page and Home animation | `_pages/scattering.md`, `_pages/home.md`, `_includes/scattering.html`, `assets/js/scattering.js` (scenes, captions, pattern calculation), `_sass/layouts/_scattering.scss` |
 | Words used on that page | `GLOSSARY.md`                          |
 | Styling                 | `_sass/`                                          |
 | Logo (navbar, tab icon, home-screen icon) | `favicon.svg`                   |

@@ -8,6 +8,7 @@ permalink: /about/
 
 <div class="section-card" markdown="0">
 <p>I’m a physicist at <a href="https://www.lila.ai" target="_blank" rel="noopener noreferrer">Lila Sciences</a>, where I build AI-driven workflows for X-ray characterization and data analysis. Before that, I ran X-ray experiments as a postdoc at Argonne National Laboratory, and earned my Ph.D. at Northwestern University studying how molecules assemble themselves.</p>
+<p>New to this? <a href="{{ '/scattering/' | relative_url }}">Here’s a short, animated answer to “What is X-ray physics?” &rarr;</a></p>
 <p style="margin-bottom: 0;"><a href="{{ '/allnews.html' | relative_url }}">Recent news &rarr;</a></p>
 </div>
 
