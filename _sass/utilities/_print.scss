@@ -75,9 +75,6 @@
     max-width: none;
     padding: 0;
   }
-  .home-grid {
-    display: block;
-  }
   // Card grids: Chrome moves a whole CSS grid to the next page rather than
   // splitting it between rows, which strands the heading above it. Plain
   // block flow and floats fragment correctly.
@@ -138,7 +135,6 @@
   }
 
   .section-card,
-  .profile-card,
   .team-card,
   .research-card {
     box-shadow: none;

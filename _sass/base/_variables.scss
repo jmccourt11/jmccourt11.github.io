@@ -12,18 +12,18 @@
   --accent-light: color-mix(in srgb, var(--accent-base) 8%, transparent);
   --on-accent: #ffffff;           // text placed on a solid accent background
 
-  // Light mode — warm parchment tones
-  --bg-primary: #f8f6f1;
-  --bg-secondary: #f0ece4;
-  --bg-card: #ffffff;
-  --text-primary: #2c2a25;
-  --text-secondary: #5c5850;
-  --text-muted: #6f6a61;
-  --border-color: #e2ded6;
-  --shadow-sm: 0 1px 3px rgba(44, 42, 37, 0.06);
-  --shadow-md: 0 4px 12px rgba(44, 42, 37, 0.08);
-  --shadow-lg: 0 8px 24px rgba(44, 42, 37, 0.1);
-  --shadow-navbar: 0 1px 4px rgba(44, 42, 37, 0.1);
+  // Light mode — soft lavender grey
+  --bg-primary: #ebe7f1;
+  --bg-secondary: #e0dae9;
+  --bg-card: #f6f3fa;
+  --text-primary: #2a2630;
+  --text-secondary: #524b5c;
+  --text-muted: #625a6d;
+  --border-color: #cfc6dc;
+  --shadow-sm: 0 1px 3px rgba(42, 38, 48, 0.06);
+  --shadow-md: 0 4px 12px rgba(42, 38, 48, 0.08);
+  --shadow-lg: 0 8px 24px rgba(42, 38, 48, 0.1);
+  --shadow-navbar: 0 1px 4px rgba(42, 38, 48, 0.1);
 
   // Layout
   --container-max: 1100px;
@@ -53,21 +53,21 @@
   --transition-slow: 400ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-// Dark mode — rich warm dark
+// Dark mode — deep purple black
 [data-bs-theme="dark"] {
   // Lighten the accent so text and pills meet WCAG AA on dark surfaces
   --accent: color-mix(in srgb, var(--accent-base) 62%, white);
   --accent-hover: color-mix(in srgb, var(--accent-base) 45%, white);
   --accent-light: color-mix(in srgb, var(--accent-base) 14%, transparent);
-  --on-accent: #1c1b18;
+  --on-accent: #17131e;
 
-  --bg-primary: #1c1b18;
-  --bg-secondary: #262520;
-  --bg-card: #2a2924;
-  --text-primary: #e8e4dc;
-  --text-secondary: #b5b0a5;
-  --text-muted: #9a958a;
-  --border-color: #3d3a33;
+  --bg-primary: #17131e;
+  --bg-secondary: #201a29;
+  --bg-card: #251e30;
+  --text-primary: #e9e4ef;
+  --text-secondary: #b9b0c5;
+  --text-muted: #a096ae;
+  --border-color: #3c3349;
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
   --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.4);

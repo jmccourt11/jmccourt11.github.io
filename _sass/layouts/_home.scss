@@ -1,90 +1,101 @@
 // =============================================================
-// Home page — two-column grid, editorial feel
+// Home page — intro, drifting wave, three links
 // =============================================================
 
-.home-grid {
-  display: grid;
-  grid-template-columns: 1fr 340px;
-  gap: var(--space-12);
-  align-items: start;
+.home-intro {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8) 3.5rem;
+  padding: clamp(0rem, 3vw, 2.5rem) 0 var(--space-6);
 
-  @media (max-width: 768px) {
-    grid-template-columns: 1fr;
-    gap: var(--space-8);
-  }
-}
-
-.home-content {
-  min-width: 0;
-
-  h3:first-child {
-    margin-top: 0;
+  > div {
+    flex: 1 1 27rem;
+    min-width: 0;
+    max-width: 38rem;
   }
 
-  // First paragraph — slightly larger, editorial lead-in
-  > p:first-of-type {
-    font-size: 1.0625rem;
-    line-height: 1.8;
+  h1 {
+    font-size: clamp(2.5rem, 5.5vw, 3.625rem);
+    line-height: 1.08;
+    margin: 0 0 var(--space-4);
+    &::after { display: none; }
+  }
+
+  .home-lead {
+    font-size: clamp(1.25rem, 2.1vw, 1.4375rem);
+    line-height: 1.5;
     color: var(--text-primary);
   }
-}
 
-// Hero heading — the person's name, large and prominent
-.home-hero {
-  font-family: 'Source Serif 4', Georgia, serif;
-  font-size: 2.75rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  line-height: 1.15;
-  margin-top: 0;
-  margin-bottom: var(--space-1);
-  color: var(--text-primary);
-
-  &::after {
-    display: none;
-  }
-
-  @media (max-width: 768px) {
-    font-size: 2rem;
+  .home-aside {
+    font-size: 1.125rem;
+    margin-bottom: 0;
+    text-wrap: balance;
   }
 }
 
-.home-hero-sub {
-  font-size: 1.0625rem;
-  color: var(--text-muted);
-  margin-bottom: var(--space-8);
-  font-style: italic;
-  max-width: none;
+.home-photo {
+  flex: none;
+  width: clamp(150px, 27vw, 290px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
-// Banner image — editorial frame with caption
-.banner-frame {
-  margin: var(--space-8) 0;
-  border-radius: var(--radius-xl);
-  overflow: hidden;
-  box-shadow: var(--shadow-md);
-  border: 1px solid var(--border-color);
-  background-color: var(--bg-card);
+// Runs edge to edge, outside .site-container
+.wave {
+  display: block;
+  width: 100vw;
+  height: max(104px, 9.7vw);
+  max-height: 190px;
+  margin-left: calc(50% - 50vw);
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.75;
 
-  img {
-    width: 100%;
-    display: block;
-    border-radius: 0;
-    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  path {
+    animation: wave-drift 20s linear infinite;
+    opacity: 0.8;
   }
+  path:nth-child(2) { animation-duration: 27s; opacity: 0.5; }
+  path:nth-child(3) { animation-duration: 36s; opacity: 0.3; }
 
-  &:hover img {
-    transform: scale(1.02);
+  @media (prefers-reduced-motion: reduce) {
+    path { animation: none; }
   }
+}
 
-  .banner-caption {
-    padding: var(--space-3) var(--space-4);
-    font-size: 0.75rem;
-    color: var(--text-muted);
-    font-style: italic;
+// One wavelength is 300 units, so the loop has no visible jump
+@keyframes wave-drift {
+  to { transform: translateX(-300px); }
+}
+
+.home-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  column-gap: var(--space-10);
+  margin-top: var(--space-6);
+
+  a {
+    padding: var(--space-4) 0;
     border-top: 1px solid var(--border-color);
-    background-color: var(--bg-secondary);
+    color: var(--text-secondary);
+    line-height: 1.5;
+    background-image: none;
   }
+
+  strong {
+    display: block;
+    margin-bottom: var(--space-1);
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 1.3125rem;
+    color: var(--accent);
+  }
+
+  a:hover strong { color: var(--accent-hover); }
 }
 
 // News timeline
