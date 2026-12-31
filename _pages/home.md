@@ -8,7 +8,7 @@ permalink: /
 <div>
 <h1>Hi, I’m Joey.</h1>
 <p class="home-lead">I’m a physicist who likes building things. I spent years running X-ray experiments. Now, at <a href="https://www.lila.ai" target="_blank" rel="noopener noreferrer">Lila Sciences</a>, I build AI tools that take some of the tedious work out of them.</p>
-<p class="home-aside">Away from work, I’m usually watching baseball or playing games with my partner.</p>
+<p class="home-aside">Away from work, I’m usually watching baseball or playing games (board or video).</p>
 </div>
 <img src="{{ site.photo | prepend: '/images/' | relative_url }}" class="home-photo" alt="{{ site.name }}" width="290" height="290" fetchpriority="high">
 </section>

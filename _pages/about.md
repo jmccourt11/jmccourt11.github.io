@@ -8,7 +8,6 @@ permalink: /about/
 
 <div class="section-card" markdown="0">
 <p>I’m a physicist at <a href="https://www.lila.ai" target="_blank" rel="noopener noreferrer">Lila Sciences</a>, where I build AI-driven workflows for X-ray characterization and data analysis. Before that, I ran X-ray experiments as a postdoc at Argonne National Laboratory, and earned my Ph.D. at Northwestern University studying how molecules assemble themselves.</p>
-<p>I like sitting down with scientists, finding out what slows them down, and building something that helps.</p>
 <p style="margin-bottom: 0;"><a href="{{ '/allnews.html' | relative_url }}">Recent news &rarr;</a></p>
 </div>
 
@@ -41,7 +40,7 @@ permalink: /about/
 
 <div class="section-card" markdown="0">
 <h2>Outside work</h2>
-<p style="margin-bottom: 0;">I’m a big baseball fan: Red Sox growing up, then the Cubs once I moved to Chicago for grad school. I like the numbers side as much as the games. My partner and I also play a lot of video and board games.</p>
+<p style="margin-bottom: 0;">I’m a big baseball fan: Red Sox growing up, then the Cubs once I moved to Chicago for grad school. I like the numbers side as much as the games. I also play a lot of games, board and video.</p>
 </div>
 
 <div class="section-card" markdown="0">

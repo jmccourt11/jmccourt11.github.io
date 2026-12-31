@@ -49,28 +49,17 @@
 .wave {
   display: block;
   width: 100vw;
-  height: max(104px, 9.7vw);
-  max-height: 190px;
+  height: max(130px, 12.5vw);
+  max-height: 240px;
   margin-left: calc(50% - 50vw);
   fill: none;
   stroke: var(--accent);
   stroke-width: 1.75;
+  touch-action: pan-y; // dragging sideways plays with the wave, up and down still scrolls
 
-  path {
-    animation: wave-drift 20s linear infinite;
-    opacity: 0.8;
-  }
-  path:nth-child(2) { animation-duration: 27s; opacity: 0.5; }
-  path:nth-child(3) { animation-duration: 36s; opacity: 0.3; }
-
-  @media (prefers-reduced-motion: reduce) {
-    path { animation: none; }
-  }
-}
-
-// One wavelength is 300 units, so the loop has no visible jump
-@keyframes wave-drift {
-  to { transform: translateX(-300px); }
+  path { opacity: 0.8; }
+  path:nth-child(2) { opacity: 0.5; }
+  path:nth-child(3) { opacity: 0.3; }
 }
 
 .home-links {

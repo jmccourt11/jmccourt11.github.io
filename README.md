@@ -14,7 +14,7 @@ Personal website of Joseph McCourt, built with Jekyll using the
 | News                    | `_data/news.yml`                                  |
 | Accent color            | `accent_color` in `_config.yml`                   |
 | Light and dark backgrounds | `_sass/base/_variables.scss` and `_sass/components/_navbar.scss` |
-| Home page wave          | `_includes/wave.html`, `_sass/layouts/_home.scss` |
+| Home page wave          | `_includes/wave.html`, `_sass/layouts/_home.scss`, `assets/js/site.js` |
 | Styling                 | `_sass/`                                          |
 | Logo (navbar, tab icon, home-screen icon) | `favicon.svg`                   |
 | Link preview image      | `images/social-card.png` (1200x630; a fixed image, so redo it if the logo, name, or accent color changes) |

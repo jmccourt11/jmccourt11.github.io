@@ -21,6 +21,11 @@
   items:
     - X-ray scattering and diffraction
     - Ptychography and tomography
-    - Beamline control (EPICS)
-    - Custom instruments
+    - Phase retrieval
+    - Fluorescence imaging
+    - Atomic force microscopy
+    - Circular dichroism
+    - Titration
+    - X-ray detectors and beamline control (EPICS)
+    - Interferometers and custom instruments
     - Molecular dynamics
