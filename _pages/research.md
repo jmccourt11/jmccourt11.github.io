@@ -9,11 +9,6 @@ permalink: /research/
 <div class="section-card" markdown="0">
 <h3>Current Research</h3>
 <p>Currently a Scientist at <a href="https://www.lila.ai" target="_blank" rel="noopener noreferrer">Lila Sciences</a>, building AI-driven workflows for accelerating scientific discovery. My focus is on applying machine learning and automation to X-ray characterization and data analysis pipelines.</p>
-<div class="chip-container">
-{% for interest in site.data.research_interests %}
-<span class="chip">{{ interest }}</span>
-{% endfor %}
-</div>
 </div>
 
 <div class="research-grid">

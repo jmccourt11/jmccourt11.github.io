@@ -24,7 +24,7 @@ links:
 # ============================================================
 # STEP 3: Site Settings
 # ============================================================
-accent_color: "#2a6fa8"      # theme color; light and dark variants are derived automatically
+accent_color: "#6b4aa8"      # theme color; light and dark variants are derived automatically
 dark_mode: true              # set to false to disable dark mode entirely
 math: false                  # true loads MathJax on every page; or add `math: true` to individual pages
 description: "Personal website of Joseph (Joey) McCourt, Ph.D. physicist and Scientist at Lila Sciences specializing in X-ray characterization, AI-driven data workflows, and soft matter physics."

@@ -39,7 +39,7 @@
 .year-badge {
   display: inline-block;
   float: right;
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Schibsted Grotesk', system-ui, sans-serif;
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -50,13 +50,6 @@
   border: 1px solid var(--accent);
   margin-left: var(--space-3);
   margin-top: var(--space-1);
-}
-
-// Selected publications on the home page: no list numbering
-.selected-pubs ol.bibliography {
-  list-style: none;
-  padding-left: 0;
-  margin-bottom: 0;
 }
 
 // Collapsible bibtex/abstract
@@ -128,7 +121,7 @@
   border-radius: var(--radius-full);
   background-color: var(--bg-card);
   color: var(--text-primary);
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Schibsted Grotesk', system-ui, sans-serif;
   font-size: 0.875rem;
   margin-bottom: var(--space-6);
   transition: border-color var(--transition-fast), box-shadow var(--transition-fast);

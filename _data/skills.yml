@@ -1,35 +1,31 @@
-- category: Experimental Techniques
+- category: AI agents and tools
   items:
-    - X-ray scattering
-    - Diffraction
-    - Ptychography
-    - Tomography
-    - Phase retrieval
-    - Fluorescence imaging
-    - Titration
-    - Atomic force microscopy
-    - Circular dichroism
+    - MCP servers that connect LLMs to data and APIs
+    - Agent workflows
+    - Claude Code
 
-- category: "Computational & AI"
+- category: Machine learning
+  items:
+    - PyTorch
+    - Convolutional neural networks
+
+- category: Software
   items:
     - Python
+    - REST APIs (FastAPI)
+    - Linux and Bash
+    - GPU computing
     - MATLAB
-    - Linux/Unix OS
-    - Bash
-    - Git
-    - MD simulations
-    - GPU acceleration
-    - Deep learning (PyTorch)
-    - LLMs (GPT, Cursor)
 
-- category: "Instrumentation & Communication"
+- category: Experiments and simulation
   items:
-    - X-ray detectors
-    - Beamline control (EPICS)
-    - Interferometers
-    - Custom instrumentation
-    - Real-time data acquisition
-    - Scientific presentations
-    - Technical writing
-    - Mentoring
-    - Interdisciplinary collaboration
+    - X-ray scattering and diffraction
+    - Ptychography and tomography
+    - Phase retrieval
+    - Fluorescence imaging
+    - Atomic force microscopy
+    - Circular dichroism
+    - Titration
+    - X-ray detectors and beamline control (EPICS)
+    - Interferometers and custom instruments
+    - Molecular dynamics

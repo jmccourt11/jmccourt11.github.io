@@ -124,6 +124,60 @@
     wrapper.appendChild(btn);
   });
 
+  // ----- Home Page Wave -----
+  // Three sine waves drift at different speeds. Moving a pointer over them
+  // adds a ripple there, which dies away once the pointer stops or leaves.
+
+  var wave = document.getElementById('wave');
+  if (wave && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var lines = Array.prototype.map.call(wave.querySelectorAll('path'), function (path, i) {
+      return { path: path, y: 58 + 34 * i, speed: 15 - 3.5 * i }; // speed in units per second
+    });
+    var ripple = { x: 600, target: 600, size: 0, push: 0 };
+    var lastTime = null;
+    var frame = null;
+
+    var drawWave = function (now) {
+      var dt = lastTime === null ? 0 : Math.min((now - lastTime) / 1000, 0.05);
+      lastTime = now;
+      var t = now / 1000;
+      ripple.push *= Math.exp(-dt / 0.7);
+      ripple.size += (ripple.push - ripple.size) * Math.min(1, dt * 7);
+      ripple.x += (ripple.target - ripple.x) * Math.min(1, dt * 9);
+
+      lines.forEach(function (line, i) {
+        var d = '';
+        for (var x = 0; x <= 1200; x += 6) {
+          var away = x - ripple.x;
+          var y = line.y - 20 * Math.sin(2 * Math.PI * (x + line.speed * t) / 300 + i * 1.3) -
+            ripple.size * Math.exp(-(away * away) / 16200) * Math.cos(away / 13 - i * 0.6 - t * 5);
+          d += (x ? 'L' : 'M') + x + ' ' + y.toFixed(1);
+        }
+        line.path.setAttribute('d', d + 'V400H0Z');
+      });
+      frame = requestAnimationFrame(drawWave);
+    };
+
+    wave.addEventListener('pointermove', function (e) {
+      var x = new DOMPoint(e.clientX, e.clientY).matrixTransform(wave.getScreenCTM().inverse()).x;
+      if (ripple.size < 1) ripple.x = x; // start a new ripple where the pointer is
+      ripple.push = Math.min(24, ripple.push + 2 + Math.abs(x - ripple.target) * 0.15);
+      ripple.target = x;
+    });
+
+    // Draw only while the wave is on screen
+    new IntersectionObserver(function (entries) {
+      var visible = entries[entries.length - 1].isIntersecting;
+      if (visible && frame === null) {
+        lastTime = null;
+        frame = requestAnimationFrame(drawWave);
+      } else if (!visible && frame !== null) {
+        cancelAnimationFrame(frame);
+        frame = null;
+      }
+    }).observe(wave);
+  }
+
   // ----- Back to Top Button -----
 
   var topBtn = document.createElement('button');

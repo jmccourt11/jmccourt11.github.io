@@ -24,7 +24,7 @@ information out of it.
 
 ## Things that break easily
 - **Publications:** entries come from `assets/ref.bib`. Check details against the DOI record. Put compound
-  surnames in braces, such as `{Olvera de la Cruz}, Monica`. `selected={true}` shows an entry on the home page.
+  surnames in braces, such as `{Olvera de la Cruz}, Monica`.
 - **Links:** use trailing slashes for pages, such as `/research/`. `about.html`, `research.html`,
   `interests.html`, and `contact.html` in the root redirect old addresses, so keep their explicit permalinks.
 - **Bootstrap:** its files are in `_sass/bootstrap/`, including `vendor/_rfs.scss`. Keep the `.gitignore`

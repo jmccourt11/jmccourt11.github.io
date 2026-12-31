@@ -9,7 +9,7 @@
 
     {% include header.html %}
 
-    <main id="main" class="site-container">
+    <main id="main"{% unless page.full_width %} class="site-container"{% endunless %}>
       {{ content }}
     </main>
 
