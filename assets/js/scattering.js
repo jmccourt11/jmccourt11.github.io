@@ -178,7 +178,7 @@
         draw: function (ctx, t) {
           lattice(7, mix(10, 17, t), function (x, y) { circle(ctx, x, y, 4); });
         } },
-      { caption: 'Changing the shape leaves the spots in place, but changes how bright each one is. Tall copies fade the spots above and below.',
+      { caption: 'Changing the shape of each copy leaves the spots in place.',
         draw: function (ctx, t) {
           lattice(7, 16, function (x, y) { ellipse(ctx, x, y, mix(4.5, 2.5, t), mix(4.5, 7, t)); });
         } }
