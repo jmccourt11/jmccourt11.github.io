@@ -19,13 +19,12 @@
   {% if site.social_image %}<meta name="twitter:image" content="{{ site.social_image | prepend: '/images/' | absolute_url }}">{% endif %}
 
   <!-- Fonts are self-hosted (assets/fonts/, declared in _sass/base/_fonts.scss).
-       Preload the two faces used above the fold. -->
-  <link rel="preload" href="{{ '/assets/fonts/source-serif-4-latin-normal-wght.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="{{ '/assets/fonts/dm-sans-latin-normal-wght.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+       Preload the one used above the fold. -->
+  <link rel="preload" href="{{ '/assets/fonts/schibsted-grotesk-latin-normal-wght.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 
   <!-- Styles -->
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
-  <meta name="theme-color" content="{{ site.accent_color | default: '#1a7a6d' }}">
+  <meta name="theme-color" content="#24143f">
   <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
   <!-- favicon.svg is the logo, drawn in the accent color; the navbar uses it too.
        favicon.ico and apple-touch-icon.png are rasterized from it during deployment

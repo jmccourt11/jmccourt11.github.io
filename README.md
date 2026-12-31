@@ -13,7 +13,7 @@ Personal website of Joseph McCourt, built with Jekyll using the
 | Experience, skills      | `_data/experience.yml`, `_data/skills.yml`        |
 | News                    | `_data/news.yml`                                  |
 | Accent color            | `accent_color` in `_config.yml`                   |
-| Light and dark backgrounds | `_sass/base/_variables.scss` and `_sass/components/_navbar.scss` |
+| Light and dark backgrounds | `_sass/base/_variables.scss`                   |
 | Home page wave          | `_includes/wave.html`, `_sass/layouts/_home.scss`, `assets/js/site.js` |
 | Styling                 | `_sass/`                                          |
 | Logo (navbar, tab icon, home-screen icon) | `favicon.svg`                   |

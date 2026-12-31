@@ -131,7 +131,7 @@
   var wave = document.getElementById('wave');
   if (wave && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var lines = Array.prototype.map.call(wave.querySelectorAll('path'), function (path, i) {
-      return { path: path, y: 57 + 18 * i, speed: 15 - 3.5 * i }; // speed in units per second
+      return { path: path, y: 58 + 34 * i, speed: 15 - 3.5 * i }; // speed in units per second
     });
     var ripple = { x: 600, target: 600, size: 0, push: 0 };
     var lastTime = null;
@@ -149,11 +149,11 @@
         var d = '';
         for (var x = 0; x <= 1200; x += 6) {
           var away = x - ripple.x;
-          var y = line.y - 20 * Math.sin(2 * Math.PI * (x + line.speed * t) / 300) -
+          var y = line.y - 20 * Math.sin(2 * Math.PI * (x + line.speed * t) / 300 + i * 1.3) -
             ripple.size * Math.exp(-(away * away) / 16200) * Math.cos(away / 13 - i * 0.6 - t * 5);
           d += (x ? 'L' : 'M') + x + ' ' + y.toFixed(1);
         }
-        line.path.setAttribute('d', d);
+        line.path.setAttribute('d', d + 'V400H0Z');
       });
       frame = requestAnimationFrame(drawWave);
     };

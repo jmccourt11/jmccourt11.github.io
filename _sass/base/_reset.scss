@@ -2,11 +2,6 @@
 // Reset + global atmosphere
 // =============================================================
 
-html,
-body {
-  overflow-x: clip; // the home page wave is as wide as the window, scrollbar included
-}
-
 html {
   scroll-behavior: smooth;
 

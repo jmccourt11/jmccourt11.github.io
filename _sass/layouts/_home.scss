@@ -1,6 +1,21 @@
 // =============================================================
-// Home page — intro, drifting wave, three links
+// Home page — dark intro, waves you can play with, three links
 // =============================================================
+
+// Same colors in light and dark mode; the last wave matches the page below
+.home-hero {
+  background-color: var(--bg-hero);
+  color: #fff;
+
+  a { color: #cdb8f3; }
+}
+
+.home-intro,
+.home-links {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
 
 .home-intro {
   display: flex;
@@ -8,69 +23,71 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-8) 3.5rem;
-  padding: clamp(0rem, 3vw, 2.5rem) 0 var(--space-6);
+  padding-top: clamp(2rem, 5vw, 4rem);
+  padding-bottom: var(--space-4);
 
   > div {
     flex: 1 1 27rem;
     min-width: 0;
-    max-width: 38rem;
+    max-width: 39rem;
   }
 
   h1 {
-    font-size: clamp(2.5rem, 5.5vw, 3.625rem);
-    line-height: 1.08;
-    margin: 0 0 var(--space-4);
+    margin: 0 0 var(--space-6);
+    color: inherit;
+    font-size: clamp(3rem, 7.5vw, 5.25rem);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.02;
     &::after { display: none; }
   }
 
   .home-lead {
+    color: inherit;
     font-size: clamp(1.25rem, 2.1vw, 1.4375rem);
     line-height: 1.5;
-    color: var(--text-primary);
+    text-wrap: pretty;
   }
 
   .home-aside {
-    font-size: 1.125rem;
     margin-bottom: 0;
+    color: #cbbde3;
+    font-size: 1.125rem;
+    line-height: 1.6;
     text-wrap: balance;
   }
 }
 
 .home-photo {
   flex: none;
-  width: clamp(150px, 27vw, 290px);
+  width: clamp(150px, 27vw, 300px);
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 50%;
 }
 
-// Runs edge to edge, outside .site-container
 .wave {
   display: block;
-  width: 100vw;
-  height: max(130px, 12.5vw);
-  max-height: 240px;
-  margin-left: calc(50% - 50vw);
-  fill: none;
-  stroke: var(--accent);
-  stroke-width: 1.75;
-  touch-action: pan-y; // dragging sideways plays with the wave, up and down still scrolls
+  width: 100%;
+  height: max(150px, 15.8vw);
+  max-height: 300px;
+  touch-action: pan-y; // dragging sideways plays with the waves, up and down still scrolls
 
-  path { opacity: 0.8; }
-  path:nth-child(2) { opacity: 0.5; }
-  path:nth-child(3) { opacity: 0.3; }
+  path { fill: #4b2e85; }
+  path:nth-child(2) { fill: #8a67d0; }
+  path:nth-child(3) { fill: var(--bg-primary); }
 }
 
 .home-links {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
   column-gap: var(--space-10);
-  margin-top: var(--space-6);
+  margin-top: var(--space-4);
 
   a {
     padding: var(--space-4) 0;
-    border-top: 1px solid var(--border-color);
+    border-top: 2px solid var(--border-color);
     color: var(--text-secondary);
     line-height: 1.5;
     background-image: none;
@@ -79,8 +96,9 @@
   strong {
     display: block;
     margin-bottom: var(--space-1);
-    font-family: 'Source Serif 4', Georgia, serif;
-    font-size: 1.3125rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.25;
     color: var(--accent);
   }
 
@@ -106,7 +124,7 @@
     color: var(--text-muted);
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Schibsted Grotesk', system-ui, sans-serif;
   }
 
   .news-headline {
